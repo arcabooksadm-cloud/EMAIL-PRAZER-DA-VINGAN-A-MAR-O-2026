@@ -8,3 +8,4 @@
 <img width="1084" height="923" alt="O-PRAZER-DA-VINGANÇA_03" src="https://github.com/user-attachments/assets/6575ac5a-4871-4007-957e-aba048fe859d" />
 <img width="1084" height="1015" alt="O-PRAZER-DA-VINGANÇA_02" src="https://github.com/user-attachments/assets/cbaa0edb-844f-4a75-ba50-34a080758e65" />
 <img width="1084" height="962" alt="O-PRAZER-DA-VINGANÇA_01" src="https://github.com/user-attachments/assets/f9fe0b68-3164-4138-a3dc-e1f68a569c4e" />
+<img width="1084" height="260" alt="O-PRAZER-DA-VINGANÇA_07" src="https://github.com/user-attachments/assets/83a687be-0ee2-4bfc-8de9-ef7a39daf815" />
